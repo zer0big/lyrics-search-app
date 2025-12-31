@@ -36,6 +36,8 @@ Thumbs.db
 
 # Logs
 *.log
+logs.txt
+*.txt
 
 # Temporary files
 *.tmp
@@ -44,3 +46,30 @@ Thumbs.db
 # Output files
 out_*.json
 deploy-output.json
+
+# Deploy artifacts
+*.zip
+deploy*.ps1
+deploy*.sh
+deploy*.txt
+start-func.ps1
+run.bat
+
+# Old Azure Functions files (archived)
+function_app.py
+flask_test.py
+ingest_musicbrainz.py
+host.json
+local.settings.json.example
+requirements-dev.txt
+
+# Old project folders
+hello_http/
+ingest_musicbrainz/
+musicbrainz_ingest/
+musicbrainz_ingest_http/
+kudu_inspect/
+collected_kudu/
+collected_logs/
+scripts/
+tests/

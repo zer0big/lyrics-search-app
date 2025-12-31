@@ -580,20 +580,23 @@ Metal warriors, that's what we are"""
                                  error=None)
 
 if __name__ == '__main__':
+    import os
+    port = int(os.environ.get('PORT', 8000))
+    
     print("\n" + "="*60)
     print("🎵 가사 검색 & 의미 분석 서비스")
     print("="*60)
-    print("\n서버 URL: http://localhost:5000")
+    print(f"\n서버 URL: http://0.0.0.0:{port}")
     
     if GENIUS_API_TOKEN == "your_token_here":
         print("\n⚠️  경고: API 토큰이 설정되지 않았습니다!")
         print("1. https://genius.com/api-clients 에서 계정 생성")
         print("2. 'New API Client' 생성")
         print("3. 'Generate Access Token' 클릭")
-        print("4. lyrics_app.py의 GENIUS_API_TOKEN에 토큰 입력\n")
+        print("4. 환경 변수 GENIUS_API_TOKEN 설정\n")
     else:
         print("✓ API 토큰 설정됨\n")
     
     print("="*60 + "\n")
     
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    app.run(host='0.0.0.0', port=port, debug=False)
